@@ -1,5 +1,7 @@
 # Menu Principal
 
+## [Inicio](Home)
+
 ## Inception
 
 * [Repositorio](https://github.com/AndresClavijoRo/VinilosApp)
