@@ -1,1 +1,25 @@
-Welcome to the VinilosApp wiki!
+# Welcome to the VinilosApp wiki!
+
+En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilos App**, se encuentra dividido en cuatro grandes partes ( *Inception* , *Iteracion 1*, *Iteracion 2*, *Iteracion 3* ) puede navegar por cada una de ellas desde esta pagina o desde el menu lateral derecho.
+
+## Inception
+
+* [Repositorio](https://github.com/AndresClavijoRo/VinilosApp)
+* [BackLog/Planeacion](https://github.com/users/AndresClavijoRo/projects/2)
+* [Diseño UX/UI](Diseño_UX-UI)
+* [Retrospectiva](Retrospectiva)
+
+## Iteracion 1
+
+## Iteracion 2
+
+## Iteracion 3
+
+## Integrantes
+
+|Nombre|Correo|
+|---|---|
+|Fabio Camilo López Castellanos| <fc.lopez@uniandes.edu.co> |
+|Wilson Andres Alarcon Cuchigay| <w.alarconc@uniandes.edu.co> |
+|Jairo Ivan Bernal Acosta| <ji.bernal27@uniandes.edu.co> |
+|Andres Clavijo Rodriguez| <a.clavijo1@uniandes.edu.co> |
