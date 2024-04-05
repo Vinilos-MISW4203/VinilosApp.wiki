@@ -1,4 +1,4 @@
-# Vienvenido a la wiki de vinilosApp
+# Bienvenido a la wiki de vinilosApp
 
 En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilos App**, se encuentra dividido en cuatro grandes partes ( *Inception* , *Iteracion 1*, *Iteracion 2*, *Iteracion 3* ) puede navegar por cada una de ellas desde esta pagina o desde el menu lateral derecho.
 
