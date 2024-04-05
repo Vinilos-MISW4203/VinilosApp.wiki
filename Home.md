@@ -10,6 +10,7 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Retrospectiva](Retrospectiva)
 * [Reunion de equipo W1](https://github.com/AndresClavijoRo/VinilosApp/assets/141973161/8211a9a1-2bd3-4491-997b-8ea6cb4a751d)
 
+https://github.com/AndresClavijoRo/VinilosApp/assets/141973161/8211a9a1-2bd3-4491-997b-8ea6cb4a751d
 
 
 ## Iteracion 1
