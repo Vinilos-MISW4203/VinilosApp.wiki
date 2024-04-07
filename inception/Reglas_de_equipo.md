@@ -1,5 +1,8 @@
 # Registro de equipos y contrato de trabajo
 
+## Acta de reunión
+[Acta_reunion_02042024.docx](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUWGSJhCcmhNmaWoLQfchcEB-cAOdvP9h6E1Hw_EjtMxsQ?e=eVZ45V)
+
 ## Integrantes
 
 |Nombre|Correo|
@@ -11,6 +14,7 @@
 
 ## Acuerdos de trabajo
 
+- Las reuniones de equipo entre semana comenzarán a las 6:15 pm hasta las 9:30 pm y el sábado en caso de ser necesario, comenzarán a partir de las 11:20 am. 
 - No se realizan commits a una rama principal sin revisión de otro compañero
 - No dudar en preguntar o avisar si hay dificultades en el desarrollo o en alguna de las actividades de la semana
 - Avisar a los demás integrantes por los canales de comunicación si hay alguna emergencia o no se puede asistir a las reuniones.
