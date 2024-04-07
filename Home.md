@@ -1,4 +1,4 @@
-# Vienvenido a la wiki de vinilosApp
+# Bienvenido a la wiki de vinilosApp
 
 En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilos App**, se encuentra dividido en cuatro grandes partes ( *Inception* , *Iteracion 1*, *Iteracion 2*, *Iteracion 3* ) puede navegar por cada una de ellas desde esta pagina o desde el menu lateral derecho.
 
@@ -10,6 +10,10 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [BackLog/Planeacion](https://github.com/users/AndresClavijoRo/projects/2)
 * [Diseño UX/UI](Diseño_UX-UI)
 * [Retrospectiva](Retrospectiva)
+* Reunion de equipo W1
+
+https://github.com/AndresClavijoRo/VinilosApp/assets/141973161/8211a9a1-2bd3-4491-997b-8ea6cb4a751d
+
 
 ## Iteracion 1
 
