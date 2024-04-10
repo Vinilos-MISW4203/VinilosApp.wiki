@@ -10,7 +10,10 @@
 * [BackLog/Planeacion](https://github.com/users/AndresClavijoRo/projects/2)
 * [Diseño UX/UI](Diseño_UX-UI)
 * [Retrospectiva](Retrospectiva)
-
+* [Reunion de equipo W1]()
+* Reunion de equipo W2
+> [Reunion 1](https://uniandes.sharepoint.com/:v:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUaZhYLdR6RImUFMs8dcJKABUF0rcNLF5uus3cS1uGa4Dw?e=jG4z0d)
+> [Reunion 2](https://uniandes.sharepoint.com/:v:/s/Ingenieradesoftwareparaaplicacionesmviles51/EVjSvBdzopBMlQY157dcNjUBpVs1XiDPCkgJGYpTgb3w3g?e=ysy8cY)
 ## Iteracion 1
 
 ## Iteracion 2
