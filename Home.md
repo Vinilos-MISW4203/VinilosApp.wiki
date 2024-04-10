@@ -14,6 +14,10 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 
 https://github.com/AndresClavijoRo/VinilosApp/assets/141973161/8211a9a1-2bd3-4491-997b-8ea6cb4a751d
 
+* Reunion de equipo W2
+https://uniandes.sharepoint.com/:v:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUaZhYLdR6RImUFMs8dcJKABUF0rcNLF5uus3cS1uGa4Dw?e=jG4z0d
+
+https://uniandes.sharepoint.com/:v:/s/Ingenieradesoftwareparaaplicacionesmviles51/EVjSvBdzopBMlQY157dcNjUBpVs1XiDPCkgJGYpTgb3w3g?e=ysy8cY
 
 ## Iteracion 1
 
