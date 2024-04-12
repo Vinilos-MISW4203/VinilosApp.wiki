@@ -7,8 +7,8 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Repositorio](https://github.com/AndresClavijoRo/VinilosApp)
 * [Reglas de equipo](Reglas_de_equipo)
 * [Listado Historias Usuario](Historias_de_usuario)
-* [BackLog/Planeacion](https://github.com/users/AndresClavijoRo/projects/2)
-* [BackLog/Tareas por historia](https://github.com/users/AndresClavijoRo/projects/3/views/6)
+* [BackLog/Planeacion](https://github.com/orgs/Vinilos-MISW4203/projects/4/views/6)
+* [BackLog/Tareas por historia](https://github.com/orgs/Vinilos-MISW4203/projects/2/views/6)
 * [Diseño UX/UI](Diseño_UX-UI)
 * [Retrospectiva](Retrospectiva)
 * Reunion de equipo W1
