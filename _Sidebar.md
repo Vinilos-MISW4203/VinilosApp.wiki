@@ -7,6 +7,7 @@
 * [Repositorio](https://github.com/AndresClavijoRo/VinilosApp)
 * [Reglas de equipo](Reglas_de_equipo)
 * [Listado Historias Usuario](Historias_de_usuario)
+  * [Metodo de puntuacion](Metodo_de_puntuacion)
 * [BackLog/Planeacion](https://github.com/orgs/Vinilos-MISW4203/projects/4/views/6)
 * [BackLog/Tareas por historia](https://github.com/orgs/Vinilos-MISW4203/projects/2/views/6)
 * [Diseño UX/UI](Diseño_UX-UI)
