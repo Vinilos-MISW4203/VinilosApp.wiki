@@ -14,6 +14,8 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 
 ## Iteracion 1
 
+* [Reuniones de equipo](Reuniones_seguimiento_I1_1)
+
 ## Iteracion 2
 
 ## Iteracion 3
