@@ -15,6 +15,9 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 ## Iteracion 1
 
 * [Reuniones de equipo](Reuniones_seguimiento_I1_1)
+* [Diseño Arquitectonico](Diseno_arquitectonico_I1)
+* [Estrategia de pruebas](Estrategia_de_prebas_I1)
+
 
 ## Iteracion 2
 
