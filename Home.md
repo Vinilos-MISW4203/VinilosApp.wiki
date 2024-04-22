@@ -14,10 +14,11 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 
 ## Iteracion 1
 
+* [Retrospectiva Inception](Retrospectiva)
 * [Reuniones de equipo](Reuniones_seguimiento_I1_1)
 * [Diseño Arquitectonico](Diseno_arquitectonico_I1)
-* [Estrategia de pruebas](Estrategia_de_prebas_I1)
-
+* [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ESRqlxnU_FBFmLgl4Z3WyfgBr5koMRb0okQgiWXax4D7yA?e=WEzBm2)
+* [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EbqOpLoOiWdJuLumwlc53ugBNhSnI2PbeHOPJAodPRsgkQ?e=4kl623)
 
 ## Iteracion 2
 
