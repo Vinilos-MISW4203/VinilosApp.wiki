@@ -5,3 +5,7 @@ Para la retrospectiva, llevamos a cabo un tablero DAKI donde cada integrante exp
 ## Video retrospectiva
 
 [Retrospectiva inception](https://uniandes.sharepoint.com/:v:/s/Ingenieradesoftwareparaaplicacionesmviles51/EdSCXohIQYNIpsjqxMyR0XoBDdbtUsFBsrdt0vu7ANOPVg?e=hDzqeE)
+
+## Resultado Retrospectiva
+
+![lista_albums](./assets/inception/ResultRetrospective.jpg)
