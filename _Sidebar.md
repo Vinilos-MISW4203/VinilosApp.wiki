@@ -19,6 +19,7 @@
 * [Diseño Arquitectonico](Diseno_arquitectonico_I1)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ESRqlxnU_FBFmLgl4Z3WyfgBr5koMRb0okQgiWXax4D7yA?e=WEzBm2)
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EbqOpLoOiWdJuLumwlc53ugBNhSnI2PbeHOPJAodPRsgkQ?e=4kl623)
+* [Issues](https://github.com/orgs/Vinilos-MISW4203/projects/2/views/7)
 
 ## Iteracion 2
 
