@@ -23,7 +23,7 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 
 ## Iteracion 2
 
-* [Reuniones de equipo](Reuniones_seguimiento_IReuniones_seguimiento_I2)
+* [Reuniones de equipo](Reuniones_seguimiento_I2)
 * [Diseño Arquitectonico](Diseno_arquitectonico_I2)
 * [Estrategia de pruebas]()
 * [Issues]()
