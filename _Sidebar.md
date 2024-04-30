@@ -12,18 +12,23 @@
 * [Reuniones de equipo](Reuniones_seguimiento)
 * [Retrospectiva](Retrospectiva)
 
-## Iteracion 1
+## Iteración 1
 
-* [Retrospectiva Inception](Retrospectiva)
 * [Reuniones de equipo](Reuniones_seguimiento_I1_1)
 * [Diseño Arquitectonico](Diseno_arquitectonico_I1)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ESRqlxnU_FBFmLgl4Z3WyfgBr5koMRb0okQgiWXax4D7yA?e=WEzBm2)
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EbqOpLoOiWdJuLumwlc53ugBNhSnI2PbeHOPJAodPRsgkQ?e=4kl623)
 * [Issues](https://github.com/orgs/Vinilos-MISW4203/projects/2/views/7)
+* [Retrospectiva sprint 1](Retrospectiva_I1)
 
-## Iteracion 2
+## Iteración 2
 
-## Iteracion 3
+* [Reuniones de equipo](Reuniones_seguimiento_IReuniones_seguimiento_I2)
+* [Diseño Arquitectonico](Diseno_arquitectonico_I2)
+* [Estrategia de pruebas]()
+* [Issues]()
+
+## Iteración 3
 
 ## Formatos
 
