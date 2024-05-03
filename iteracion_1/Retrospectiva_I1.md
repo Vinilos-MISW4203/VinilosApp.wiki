@@ -8,4 +8,4 @@ Para la retrospectiva, llevamos a cabo un tablero DAKI donde cada integrante exp
 
 ## Resultado Retrospectiva
 
-![Resultado Retrospectiva](/assets/iteracion_1/ResultRetrospective.jpg)
+![Resultado Retrospectiva](./assets/iteracion_1/ResultRetrospective.jpg)
