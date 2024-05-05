@@ -25,7 +25,10 @@
 
 * [Reuniones de equipo](Reuniones_seguimiento_I2)
 * [Diseño Arquitectonico](Diseno_arquitectonico_I2)
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETkPVai5vCZHpWT86r_waFcBtHh9HMnK_KoptqAqCIMJ2g?e=t3fIbD)
+* [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZ97M1RUmDpJryFgMl2uE5cBGBQ8s8RylQdapTsMp89IOw?e=E51dKi)
+* [Micro-optimizaciones](Micro_optimizaciones)
+* [Reporte Perfilamiento]()
 * [Issues]()
 
 ## Iteración 3
