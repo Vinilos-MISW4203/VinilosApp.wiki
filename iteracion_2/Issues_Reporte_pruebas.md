@@ -11,5 +11,4 @@ En el siguiente link se encuentra el reporte de las pruebas generados por androi
 
 [Resultado estrategia de pruebas](https://uniandes.sharepoint.com/:u:/s/Ingenieradesoftwareparaaplicacionesmviles51/Ec-JzuGG3EdGm6kPhXEHYmIBdbDM2Gb9VPjJ2suKDaw-Pg?e=8ojIBf)
 
-
 ![Resultado estrategia de pruebas imagen](./assets/iteracion_2/result_test.gif)
