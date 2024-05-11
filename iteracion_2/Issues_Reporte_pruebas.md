@@ -9,3 +9,4 @@ En el link se pueden encontrar el reporte del estado y los links generados en el
 
 En el siguiente link se encuentra el reporte de las pruebas generados por android studio, cabe aclarar que las pruebas no fueron generadas por espresso sino que fueron generadas por la libreria de pruebas de compose.
 
+[Resultado estrategia de pruebas](<./assets/iteracion_2/Test_Results-Tests_in_com_vinilos_misw4203_grupo6_202412.html>)
