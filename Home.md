@@ -29,8 +29,9 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZ97M1RUmDpJryFgMl2uE5cBGBQ8s8RylQdapTsMp89IOw?e=E51dKi)
 * [Burndown](Burndown)
 * [Micro-optimizaciones](Micro_optimizaciones)
-* [Reporte Perfilamiento]()
-* [Issues]()
+* [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
+* [Reporte Perfilamiento](reporte-perfilamiento)
+* [Issues - Reporte pruebas](Reporte_pruebas)
 
 ## Iteracion 3
 
