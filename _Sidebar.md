@@ -30,8 +30,8 @@
 * [Burndown](Burndown)
 * [Micro-optimizaciones](Micro_optimizaciones)
 * [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
-* [Reporte Perfilamiento](reporte-perfilamiento)
-* [Issues - Reporte pruebas](Reporte_pruebas)
+* [Reporte Perfilamiento](Reporte_perfilamiento)
+* [Issues - Reporte pruebas](Issues_Reporte_pruebas)
 
 ## Iteración 3
 

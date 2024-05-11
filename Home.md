@@ -21,7 +21,7 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Issues](https://github.com/orgs/Vinilos-MISW4203/projects/2/views/7)
 * [Retrospectiva sprint 1](Retrospectiva_I1)
 
-## Iteracion 2
+## Iteración 2
 
 * [Reuniones de equipo](Reuniones_seguimiento_I2)
 * [Diseño Arquitectonico](Diseno_arquitectonico_I2)
@@ -30,8 +30,8 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Burndown](Burndown)
 * [Micro-optimizaciones](Micro_optimizaciones)
 * [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
-* [Reporte Perfilamiento](reporte-perfilamiento)
-* [Issues - Reporte pruebas](Reporte_pruebas)
+* [Reporte Perfilamiento](Reporte_perfilamiento)
+* [Issues - Reporte pruebas](Issues_Reporte_pruebas)
 
 ## Iteracion 3
 
