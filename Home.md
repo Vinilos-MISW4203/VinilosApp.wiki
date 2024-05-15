@@ -32,6 +32,7 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
 * [Reporte Perfilamiento](Reporte_perfilamiento)
 * [Issues - Reporte pruebas](Issues_Reporte_pruebas)
+* [Retrospectiva sprint 1](Retrospectiva_I2)
 
 ## Iteracion 3
 
