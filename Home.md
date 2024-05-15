@@ -28,11 +28,11 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETkPVai5vCZHpWT86r_waFcBtHh9HMnK_KoptqAqCIMJ2g?e=t3fIbD)
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZ97M1RUmDpJryFgMl2uE5cBGBQ8s8RylQdapTsMp89IOw?e=E51dKi)
 * [Burndown](Burndown)
-* [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
 * [Micro-optimizaciones](Micro_optimizaciones)
+* [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
 * [Reporte Perfilamiento](Reporte_perfilamiento)
 * [Issues - Reporte pruebas](Issues_Reporte_pruebas)
-* [Retrospectiva sprint 1](Retrospectiva_I2)
+* [Retrospectiva sprint 2](Retrospectiva_I2)
 
 ## Iteracion 3
 
