@@ -12,5 +12,5 @@
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | [@jibernal27](https://github.com/jibernal27)     |
 | [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | [@fclopez4](https://github.com/fclopez4)    |
 | [HU09](HU09) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | [@fclopez4](https://github.com/fclopez4)    |
-| [HU10](HU10) |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | [@fclopez4](https://github.com/jibernal27)|
+| [HU10](HU10) |Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | [@jibernal27](https://github.com/jibernal27)|
 
