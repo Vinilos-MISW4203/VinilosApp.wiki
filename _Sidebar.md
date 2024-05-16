@@ -36,6 +36,8 @@
 
 ## Iteración 3
 
+* [Reuniones de equipo](Reuniones_seguimiento_I3)
+
 ## Formatos
 
 * [F01 Listado Historias de Usuario](f01)

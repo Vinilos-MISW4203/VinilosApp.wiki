@@ -34,7 +34,9 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Issues - Reporte pruebas](Issues_Reporte_pruebas)
 * [Retrospectiva sprint 2](Retrospectiva_I2)
 
-## Iteracion 3
+## Iteración 3
+
+* [Reuniones de equipo](Reuniones_seguimiento_I3)
 
 ## Integrantes Grupo 6
 
