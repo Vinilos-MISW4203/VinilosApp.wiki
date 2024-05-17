@@ -37,6 +37,9 @@
 ## Iteración 3
 
 * [Reuniones de equipo](Reuniones_seguimiento_I3)
+* [Diseño Arquitectonico](Diseno_arquitectonico_I3)
+* [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EcJL17Q785hKhTwm8btxhAoBy5PfeVk79IxIqkb8Tso51Q?e=kyFj8R)
+* [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZm1vAKX4wpAtybqXq6Nce8BtlNkyUy_-8oyhAvJC0f56w?e=rFADVD)
 
 ## Formatos
 
