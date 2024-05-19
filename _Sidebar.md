@@ -27,11 +27,11 @@
 * [Diseño Arquitectonico](Diseno_arquitectonico_I2)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETkPVai5vCZHpWT86r_waFcBtHh9HMnK_KoptqAqCIMJ2g?e=t3fIbD)
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZ97M1RUmDpJryFgMl2uE5cBGBQ8s8RylQdapTsMp89IOw?e=E51dKi)
-* [Burndown](Burndown)
 * [Micro-optimizaciones](Micro_optimizaciones)
-* [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
 * [Reporte Perfilamiento](Reporte_perfilamiento)
 * [Issues - Reporte pruebas](Issues_Reporte_pruebas)
+* [Burndown](Burndown)
+* [Reflexion Estimacion Iteracion 1](Reflexion_Estimacion_Iteracion_1)
 * [Retrospectiva sprint 2](Retrospectiva_I2)
 
 ## Iteración 3
@@ -40,6 +40,12 @@
 * [Diseño Arquitectonico](Diseno_arquitectonico_I3)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EcJL17Q785hKhTwm8btxhAoBy5PfeVk79IxIqkb8Tso51Q?e=kyFj8R)
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZm1vAKX4wpAtybqXq6Nce8BtlNkyUy_-8oyhAvJC0f56w?e=rFADVD)
+* [Burndown y Reflexión](Burndown_I3)
+* [Micro-optimizaciones](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUoljwipWYlHiBPGoB3_4iABAvvTDJDXjPp2DYrtsgZ9OQ?e=mYU5Oi)
+* [Reporte Perfilamiento](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUJZBQU1yXVPg1vWwML5_TEBxuMWm1K4-Ewkz9INlJclAA?e=prc9nu)
+* [Reporte pruebas reconocimiento y exploración](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETN7lLTBaAlIsuaBiG72WjsB1-GgDk-y_r6xYXtPaCtawg?e=6wbTfo)
+* [Reporte Accesibilidad](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EWXYP6faVMBGvJ2Ec4L2za8Bz64C01ZI_0wf33OFEhgw2A?e=uWvSR6)
+
 
 ## Formatos
 
