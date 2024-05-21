@@ -42,10 +42,9 @@
 * [Inventario de pruebas](https://uniandes.sharepoint.com/:x:/s/Ingenieradesoftwareparaaplicacionesmviles51/EZm1vAKX4wpAtybqXq6Nce8BtlNkyUy_-8oyhAvJC0f56w?e=rFADVD)
 * [Burndown y Reflexión](Burndown_I3)
 * [Micro-optimizaciones](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUoljwipWYlHiBPGoB3_4iABAvvTDJDXjPp2DYrtsgZ9OQ?e=mYU5Oi)
-* [Reporte Perfilamiento](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUJZBQU1yXVPg1vWwML5_TEBxuMWm1K4-Ewkz9INlJclAA?e=prc9nu)
+* [Reporte Perfilamiento](Reporte_perfilamiento_I3)
 * [Reporte pruebas reconocimiento y exploración](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETN7lLTBaAlIsuaBiG72WjsB1-GgDk-y_r6xYXtPaCtawg?e=6wbTfo)
 * [Reporte Accesibilidad](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EWXYP6faVMBGvJ2Ec4L2za8Bz64C01ZI_0wf33OFEhgw2A?e=uWvSR6)
-
 
 ## Formatos
 
