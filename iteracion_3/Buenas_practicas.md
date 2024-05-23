@@ -3,6 +3,8 @@
 Para el manejo de las buenas practicas se realizaron las recomendaciones mencionadas en lo largo del curso, acontinuacion mencionamos los cambios mas relevantes que realizamos.
 
 ## Mejora consumo de memoria
+* ImageLoader
+Para la optimización de memoria se realizó la implementación de ImageLoader que es un servicio de la librería Coil para controlar el cache de las imágenes cargadas a través de una url, con esta implementación las imágenes de los álbumes, artistas y coleccionistas son cargadas solamente una vez desde internet y posteriormente son almacenadas en la cache para ser recuperadas cada vez que se solicite la misma imagen, esto disminuye los request que se envían para cargar las imagenes.
 
 ## Evitar ANRs
 
