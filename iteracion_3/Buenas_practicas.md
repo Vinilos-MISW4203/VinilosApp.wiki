@@ -5,6 +5,7 @@ Para el manejo de las buenas practicas se realizaron las recomendaciones mencion
 ## Mejora consumo de memoria
 * **ImageLoader**
 Para la optimización de memoria se realizó la implementación de ImageLoader que es un servicio de la librería Coil para controlar el cache de las imágenes cargadas a través de una url, con esta implementación las imágenes de los álbumes, artistas y coleccionistas son cargadas solamente una vez desde internet y posteriormente son almacenadas en la cache para ser recuperadas cada vez que se solicite la misma imagen, esto disminuye los request que se envían para cargar las imagenes.
+* [Buenas practicas consumo de memoria](https://uniandes.sharepoint.com/:w:/r/sites/Ingenieradesoftwareparaaplicacionesmviles51/Documentos%20compartidos/General/SEMANA_7/Reporte%20consumo%20de%20memoria.docx?d=w864489246a934013b171a821c15fbe13&csf=1&web=1&e=sd4H81)
 
 ## Evitar ANRs
 
