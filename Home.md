@@ -45,7 +45,6 @@ En esta wiki encontrara toda la informacion relacionada a la aplicacion **Vinilo
 * [Micro-optimizaciones](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EUoljwipWYlHiBPGoB3_4iABAvvTDJDXjPp2DYrtsgZ9OQ?e=mYU5Oi)
 * [Reporte Perfilamiento](Reporte_perfilamiento_I3)
 * [Reporte pruebas reconocimiento y exploración](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETN7lLTBaAlIsuaBiG72WjsB1-GgDk-y_r6xYXtPaCtawg?e=6wbTfo)
-* [Reporte Accesibilidad](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/EWXYP6faVMBGvJ2Ec4L2za8Bz64C01ZI_0wf33OFEhgw2A?e=uWvSR6)
 * [Buenas Practicas](Buenas_practicas)
 
 ## Integrantes Grupo 6
