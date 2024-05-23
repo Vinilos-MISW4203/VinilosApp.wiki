@@ -1,4 +1,4 @@
-# Burndown y Reflexión
+# Burndown
 
 ## Burndown
 
