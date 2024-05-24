@@ -10,6 +10,9 @@ Para el manejo de las buenas practicas se realizaron las recomendaciones mencion
 * [Buenas practicas consumo de memoria](https://uniandes.sharepoint.com/:w:/r/sites/Ingenieradesoftwareparaaplicacionesmviles51/Documentos%20compartidos/General/SEMANA_7/Reporte%20consumo%20de%20memoria.docx?d=w864489246a934013b171a821c15fbe13&csf=1&web=1&e=sd4H81)
 
 ## Evitar ANRs
+* **Dispatchers:** Se implementa el uso de los dispatcher *IO* y *Main* en todos los ViewModel con Coroutines que solicitan datos al repositorio y que posteriormente requieran actualizar la interfaz de usuario.
+
+* [ANRs](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ERtaw47-4MFCryssvP4ucHABjdN1nnX90RY-28fbKA2rZA?e=sT4CqH)
 
 ## Accesibilidad
 Para mejorar la accesibilidad de nuestra aplicación, utilizamos la herramienta de prueba de accesibilidad. En cada pantalla de nuestra aplicación, generamos un reporte de accesibilidad. Una vez recopiladas todas las recomendaciones, procedimos a realizar los ajustes necesarios. En el siguiente enlace, se puede encontrar las evidencias de las recomendaciones reportadas por la herramienta de prueba de accesibilidad y una breve descripción de los cambios realizados.
