@@ -46,6 +46,7 @@
 * [Reporte Perfilamiento](Reporte_perfilamiento_I3)
 * [Reporte pruebas reconocimiento y exploración](https://uniandes.sharepoint.com/:w:/s/Ingenieradesoftwareparaaplicacionesmviles51/ETN7lLTBaAlIsuaBiG72WjsB1-GgDk-y_r6xYXtPaCtawg?e=6wbTfo)
 * [Buenas Practicas](Buenas_practicas)
+* [Issues - Reporte pruebas](Issues_Reporte_pruebas_I3)
 
 ## Formatos
 
